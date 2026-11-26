@@ -49,8 +49,8 @@
                     La educación también se construye a partir del encuentro, el intercambio y el
                     trabajo colaborativo. En el cierre de la materia <em>Práctica Profesionalizante IV</em>,
                     los <strong>IFTS 29 y 34</strong> compartieron una jornada de articulación interinstitucional
-                    en modalidad híbrida —con presencia física en el IFTS 34 y conexión sincrónica por Meet
-                    con estudiantes y docentes del IFTS 29—, que comenzó con las palabras de bienvenida de
+                    en modalidad híbrida -con presencia física en el IFTS 34 y conexión sincrónica por Meet
+                    con estudiantes y docentes del IFTS 29-, que comenzó con las palabras de bienvenida de
                     las autoridades y asesoras pedagógicas de ambas instituciones.
                 </p>
                 <p>
