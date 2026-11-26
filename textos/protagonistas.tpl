@@ -118,7 +118,7 @@
 
                 <div class="video-responsive">
                     <iframe
-                        src="https://drive.google.com/file/d/ID_ARCHIVO_GRUPO_2/preview"
+                        src="https://drive.google.com/file/d/1TXpYQ5fpf0U8Gt1wOZFF83X7mmJLzsCK/preview"
                         title="Video Grupo 2 - Cierre IFTS 29 e IFTS 34"
                         allow="autoplay; fullscreen"
                         loading="lazy">
@@ -149,7 +149,7 @@
 
                 <div class="video-responsive">
                     <iframe
-                        src="https://drive.google.com/file/d/ID_ARCHIVO_GRUPO_3/preview"
+                        src="https://drive.google.com/file/d/1dVm8dfuxjaLLkK0LTUmMo_ZGfVu8dODj/preview"
                         title="Video Grupo 3 - Cierre IFTS 29 e IFTS 34"
                         allow="autoplay; fullscreen"
                         loading="lazy">
