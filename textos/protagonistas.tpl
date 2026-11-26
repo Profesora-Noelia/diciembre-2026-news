@@ -80,8 +80,8 @@
                         </svg>
                     </div>
                     <div>
-                        <span class="audio-tag">Presentación 1 de 5 · IFTS 29 &amp; IFTS 34</span>
-                        <h4 class="audio-title">Grupo 1 — Sistema de Gestión Gastronómica</h4>
+                        <span class="audio-tag">Presentación 1 de 5
+                        <h4 class="audio-title">Grupo 1 - Sistema de Gestión Gastronómica</h4>
                     </div>
                 </div>
 
@@ -111,8 +111,8 @@
                         </svg>
                     </div>
                     <div>
-                        <span class="audio-tag">Presentación 2 de 5 · IFTS 29 &amp; IFTS 34</span>
-                        <h4 class="audio-title">Grupo 2 — Presentación de proyecto y solución de software</h4>
+                        <span class="audio-tag">Presentación 2 de 5 </span>
+                        <h4 class="audio-title">Grupo 2 - Presentación de proyecto y solución de software</h4>
                     </div>
                 </div>
 
@@ -142,21 +142,21 @@
                         </svg>
                     </div>
                     <div>
-                        <span class="audio-tag">Presentación 3 de 5 · IFTS 29 &amp; IFTS 34</span>
-                        <h4 class="audio-title">Grupo 3 — Presentación de proyecto y solución de software</h4>
+                        <span class="audio-tag">Presentación 3 de 5</span>
+                        <h4 class="audio-title">Grupo 3 - Presentación de proyecto y solución de software</h4>
                     </div>
                 </div>
 
                 <div class="video-responsive">
                     <iframe
-                        src="https://drive.google.com/file/d/1dVm8dfuxjaLLkK0LTUmMo_ZGfVu8dODj/preview"
+                        src="https://drive.google.com/file/d/1Rvv4P7EEFW61caVCtMxv97W7XwQ_MQVSpreview"
                         title="Video Grupo 3 - Cierre IFTS 29 e IFTS 34"
                         allow="autoplay; fullscreen"
                         loading="lazy">
                     </iframe>
                 </div>
 
-                <a class="audio-drive" href="https://drive.google.com/drive/folders/1dVm8dfuxjaLLkK0LTUmMo_ZGfVu8dODj" target="_blank" rel="noopener">
+                <a class="audio-drive" href="https://drive.google.com/drive/folders/1Rvv4P7EEFW61caVCtMxv97W7XwQ_MQVS" target="_blank" rel="noopener">
                     Ver video del Grupo 3 en la carpeta de Google Drive ↗
                 </a>
             </div>
@@ -173,8 +173,8 @@
                         </svg>
                     </div>
                     <div>
-                        <span class="audio-tag">Presentación 4 de 5 · IFTS 29 &amp; IFTS 34</span>
-                        <h4 class="audio-title">Grupo 4 — APPSOLUTAS DEV</h4>
+                        <span class="audio-tag">Presentación 4 de 5 </span>
+                        <h4 class="audio-title">Grupo 4 - APPSOLUTAS DEV</h4>
                     </div>
                 </div>
 
@@ -204,8 +204,8 @@
                         </svg>
                     </div>
                     <div>
-                        <span class="audio-tag">Presentación 5 de 5 · IFTS 29 &amp; IFTS 34</span>
-                        <h4 class="audio-title">Grupo 5 — Presentación de proyecto y cierre de jornada</h4>
+                        <span class="audio-tag">Presentación 5 de 5</span>
+                        <h4 class="audio-title">Grupo 5 - Presentación de proyecto y cierre de jornada</h4>
                     </div>
                 </div>
 
