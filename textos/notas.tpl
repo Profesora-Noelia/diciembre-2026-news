@@ -24,6 +24,13 @@
 
 <h3 class="sub-title">¿Cómo realizar la carga?</h3>
 <ul class="custom-list">
-    <li><strong>En SIU-Guaraní:</strong> completando la totalidad de los campos (fecha, nota, resultado y condición) en cada fila, incluyendo estudiantes ausentes. Ante dudas, consultar el <em>Tutorial de carga de notas del SIU Guaraní IFTS 29</em>.</li>
-    <li><strong>En Google Drive:</strong> subiendo el archivo de respaldo en formato Excel a la carpeta institucional de calificaciones al concluir las evaluaciones.</li>
+    <li>
+        <strong>En SIU-Guaraní:</strong> completando la totalidad de los campos (fecha, nota, resultado y condición) en cada fila, incluyendo estudiantes ausentes. No duden en consultar el
+        <a href="https://drive.google.com/file/d/16w5varM_jZq2FK7PboTK-8DNxq9EkGxQ/view" target="_blank" rel="noopener"><strong>Tutorial de carga de notas del SIU Guaraní IFTS 29</strong></a>.
+    </li>
+    <li>
+        <strong>En Google Drive:</strong> subiendo el archivo de respaldo en formato Excel a la
+        <a href="https://drive.google.com/drive/folders/1BUCqGBfEWi1DS1u3HlrZmixHnnAKmkHk" target="_blank" rel="noopener"><strong>carpeta institucional de calificaciones</strong></a>
+        al concluir las evaluaciones.
+    </li>
 </ul>
