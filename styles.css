@@ -480,3 +480,14 @@ footer { margin-top: 50px; display: flex; width: 100%; }
 .carousel-hint {
     text-align: left;
 }
+/* ENLACES DENTRO DE TEXTOS Y LISTAS */
+.content-block a:not(.audio-drive) {
+    color: var(--institucional-teal);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: color 0.2s ease;
+}
+
+.content-block a:not(.audio-drive):hover {
+    color: var(--institucional-navy);
+}
