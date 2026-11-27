@@ -23,13 +23,15 @@
 
 <h3 class="sub-title">Respecto del equipo docente</h3>
 <p>
-    Presentamos el Cronograma de fechas de finales de todas las materias de la carrera. Los/as
-    invitamos a revisarlo con detenimiento, recordando que en todos los casos es necesario
+    Presentamos el
+    <a href="https://docs.google.com/spreadsheets/d/11ElwPhaxXTixLVpvfQoOdAtEq_zcfqc6DUme9ook71U/edit?gid=0#gid=0" target="_blank" rel="noopener"><strong>Cronograma de fechas de finales de todas las materias de la carrera</strong></a>.
+    Los/as invitamos a revisarlo con detenimiento, recordando que en todos los casos es necesario
     registrar las calificaciones y completar el acta de cada llamado.
 </p>
 <p>
     Para acompañar en la organización e implementación de los finales, proponemos el siguiente
-    cronograma de tareas:
+    cronograma de tareas. Les solicitamos a los/as docentes de las materias con finales seguir
+    esta propuesta de plazos para coordinar los tiempos de manera fluida:
 </p>
 
 <div class="cal-card">
@@ -59,7 +61,7 @@
             <div class="cal-day" style="grid-column:6;grid-row:1" role="cell">28</div>
             <div class="cal-day" style="grid-column:7;grid-row:1" role="cell">29</div>
             <div class="cal-ev f" style="grid-column:1/2;grid-row:2">Feriado</div>
-            <div class="cal-ev t" style="grid-column:4/6;grid-row:2">Agregado de 3 preguntas al banco del cuestionario</div>
+            <div class="cal-ev t" style="grid-column:5/6;grid-row:2">Equipo técnico clona las aulas de primer llamado a finales</div>
         </div>
 
         <!-- Semana 30 nov al 6 dic -->
@@ -71,8 +73,9 @@
             <div class="cal-day" style="grid-column:5;grid-row:1" role="cell">4</div>
             <div class="cal-day" style="grid-column:6;grid-row:1" role="cell">5</div>
             <div class="cal-day" style="grid-column:7;grid-row:1" role="cell">6</div>
-            <div class="cal-ev t" style="grid-column:1/2;grid-row:2">Revisión de preguntas y cuestionarios</div>
-            <div class="cal-ev t" style="grid-column:2/3;grid-row:2">Configurar cuestionario y descripción en cada comisión</div>
+            <div class="cal-ev t" style="grid-column:2/4;grid-row:2">Agregado de 3 preguntas al banco del cuestionario en el aula primer llamado a final</div>
+            <div class="cal-ev t" style="grid-column:4/5;grid-row:2">Revisión de preguntas y cuestionarios</div>
+            <div class="cal-ev t" style="grid-column:5/6;grid-row:2">Configurar cuestionario y descripción en cada comisión</div>
         </div>
 
         <!-- Semana 7 al 13 dic -->
@@ -104,9 +107,10 @@
     <!-- Fallback móvil -->
     <ol class="cronograma-list">
         <li class="cr-feriado"><span class="cr-date">23 nov</span> Feriado</li>
-        <li><span class="cr-date">26 y 27 nov</span> Agregado de 3 preguntas al banco del cuestionario</li>
-        <li><span class="cr-date">30 nov</span> Revisión de preguntas y cuestionarios</li>
-        <li><span class="cr-date">1 dic</span> Configurar cuestionario y descripción en cada comisión</li>
+        <li><span class="cr-date">27 nov</span> Equipo técnico clona las aulas de primer llamado a finales</li>
+        <li><span class="cr-date">1 y 2 dic</span> Agregado de 3 preguntas al banco del cuestionario en el aula primer llamado a final</li>
+        <li><span class="cr-date">3 dic</span> Revisión de preguntas y cuestionarios</li>
+        <li><span class="cr-date">4 dic</span> Configurar cuestionario y descripción en cada comisión</li>
         <li class="cr-feriado"><span class="cr-date">7 y 8 dic</span> Feriado</li>
         <li class="cr-semana"><span class="cr-date">9 al 11 dic</span> Semana PRIMER LLAMADO A FINALES</li>
         <li class="cr-semana"><span class="cr-date">14 al 18 dic</span> Semana SEGUNDO LLAMADO A FINALES</li>
